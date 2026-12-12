@@ -4,7 +4,7 @@
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-2025--09--13-blue?style=flat)
 
 
-> _<!--QUOTE-->Persistence is an exploit’s best friend.<!--END_QUOTE-->_ 
+> _<!--QUOTE-->Silence in IRC, noise in logs.<!--END_QUOTE-->_ 
 
 ---
 

@@ -4,7 +4,7 @@
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-2025--09--13-blue?style=flat)
 
 
-> _<!--QUOTE-->The terminal is my canvas.<!--END_QUOTE-->_ 
+> _<!--QUOTE-->Bug bounty: digital treasure hunting.<!--END_QUOTE-->_ 
 
 ---
 
@@ -18,9 +18,9 @@
 
 - ## 📊 Quick stats
 - 🛠️ Focus: **Pentesting & Bug Bounties**  
-- 📚 Learning: <!--LEARNING-->Quantum-Safe Cryptography<!--END_LEARNING-->  
+- 📚 Learning: <!--LEARNING-->Emerging Cybersecurity<!--END_LEARNING-->  
 - 🎯 Open to: ![Collab](https://img.shields.io/badge/Collab-Bounty%20Hunts-success?style=flat-square) ![CTFs](https://img.shields.io/badge/CTFs-purple?style=flat-square)  
-- ⏱️ Last updated: <!--DATE-->2026-12-15<!--END_DATE-->
+- ⏱️ Last updated: <!--DATE-->2026-12-16<!--END_DATE-->
 
 ---
 
